@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f5f7fb;
+    padding:20px;
+}
+
+#register-form{
+    width:100%;
+    max-width:420px;
+    background:#fff;
+    padding:40px;
+    border-radius:16px;
+    border:1px solid #e5e7eb;
+    box-shadow:0 8px 25px rgba(0,0,0,0.06);
+}
+
+#register-form h2{
+    font-size:28px;
+    color:#111827;
+    margin-bottom:8px;
+}
+
+#register-form p{
+    color:#6b7280;
+    margin-bottom:28px;
+    font-size:15px;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    color:#374151;
+    font-size:14px;
+    font-weight:600;
+}
+
+.input-group input{
+    width:100%;
+    height:52px;
+    padding:0 16px;
+    border:1.5px solid #d1d5db;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+.input-group input:focus{
+    border-color:#2563eb;
+}
+
+input[type="submit"]{
+    width:100%;
+    height:52px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+@media(max-width:480px){
+    #register-form{
+        padding:28px 22px;
+    }
+
+    #register-form h2{
+        font-size:24px;
+    }
+}
+</style>
+<body>
+
+    <form id="register-form">
+    <h2>Create Account</h2>
+    <p>Enter your details to get started</p>
+
+    <div class="input-group">
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="john@example.com">
+    </div>
+
+    <div class="input-group">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="••••••••">
+    </div>
+
+    <input type="submit" value="Create Account">
+</form>
+
+    <script type="module" src="./add.js"></script>
+</body>
+</html>
